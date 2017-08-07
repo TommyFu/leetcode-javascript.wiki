@@ -1,8 +1,12 @@
 [0002. Add Two Numbers](https://github.com/TommyFu/leetcode-javascript/wiki/0002)
 
+[0020. Valid Parentheses]()
+
 [0057. Insert Interval](https://github.com/TommyFu/leetcode-javascript/wiki/0057)
 
 [0133. Clone Graph](https://github.com/TommyFu/leetcode-javascript/wiki/0133)
+
+[0191. Number of 1 Bits]()
 
 [0307. Range Sum Query - Mutable](https://github.com/TommyFu/leetcode-javascript/wiki/0307)
 
