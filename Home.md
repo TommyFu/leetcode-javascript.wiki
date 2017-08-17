@@ -6,6 +6,10 @@
 
 [0020. Valid Parentheses](https://github.com/TommyFu/leetcode-javascript/wiki/)
 
+[0039. Combination Sum](https://github.com/TommyFu/leetcode-javascript/wiki/0039)
+
+[0040. Combination Sum II](https://github.com/TommyFu/leetcode-javascript/wiki/0040)
+
 [0057. Insert Interval](https://github.com/TommyFu/leetcode-javascript/wiki/0057)
 
 [0133. Clone Graph](https://github.com/TommyFu/leetcode-javascript/wiki/0133)
