@@ -20,8 +20,14 @@
 
 [0216. Combination Sum III](https://github.com/TommyFu/leetcode-javascript/wiki/0216)
 
+[0222. Count Complete Tree Nodes](https://github.com/TommyFu/leetcode-javascript/wiki/0222)
+
+[0228. Summary Ranges](https://github.com/TommyFu/leetcode-javascript/wiki/0228)
+
 [0307. Range Sum Query - Mutable](https://github.com/TommyFu/leetcode-javascript/wiki/0307)
 
 [0313. Super Ugly Number](https://github.com/TommyFu/leetcode-javascript/wiki/0313)
 
 [0338. Counting Bits](https://github.com/TommyFu/leetcode-javascript/wiki/0338)
+
+[0343. Power of Four](https://github.com/TommyFu/leetcode-javascript/wiki/0342)
